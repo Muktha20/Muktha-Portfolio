@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fc;
+  color: #101b35;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+section {
+  padding: 80px 8%;
+}
+
+h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}

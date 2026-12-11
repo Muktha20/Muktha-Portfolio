@@ -1,0 +1,89 @@
+.education {
+    padding: 90px 8%;
+    background-color: #f8f9fc;
+}
+
+.education-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.education-heading h2 {
+    color: #101b35;
+    font-size: 38px;
+}
+
+.education-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.education-column h3,
+.certification-column h3 {
+    color: #101b35;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.education-card,
+.certification-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 15px rgba(16, 27, 53, 0.05);
+}
+
+.education-duration {
+    color: #b08b3c;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.education-card h4 {
+    color: #101b35;
+    font-size: 18px;
+    margin: 12px 0 8px;
+}
+
+.education-card p {
+    color: #626978;
+    margin-bottom: 12px;
+}
+
+.education-card strong {
+    color: #b08b3c;
+    font-size: 14px;
+}
+
+.certification-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.certificate-icon {
+    color: #b08b3c;
+    font-size: 23px;
+}
+
+.certification-card p {
+    color: #101b35;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+@media (max-width: 750px) {
+    .education-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .education-heading h2 {
+        font-size: 30px;
+    }
+}

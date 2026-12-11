@@ -1,0 +1,155 @@
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    color: #101b35;
+    margin: 15px 0;
+}
+
+.home-content h2 {
+    font-size: 26px;
+    color: #b08b3c;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #101b35;
+    color: white;
+}
+
+.btn-secondary {
+    border: 2px solid #101b35;
+    color: #101b35;
+}
+
+.btn-primary:hover {
+    background-color: #b08b3c;
+}
+
+.btn-secondary:hover {
+    background-color: #101b35;
+    color: white;
+}
+
+.home-image {
+    width: 350px;
+    height: 420px;
+    flex-shrink: 0;
+    border: 5px solid #d4af63;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(16, 27, 53, 0.15);
+}
+
+.home-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Tablet screens */
+@media (max-width: 850px) {
+    .home {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        min-height: auto;
+        padding: 60px 6%;
+        gap: 35px;
+    }
+
+    .home-content {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+    }
+
+    .home-content h2 {
+        font-size: 23px;
+    }
+
+    .home-content p {
+        font-size: 16px;
+    }
+
+    .home-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .home-image {
+        width: min(100%, 320px);
+        height: 380px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+    .home {
+        padding: 45px 5%;
+        gap: 28px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(28px, 9vw, 36px);
+    }
+
+    .home-content h2 {
+        font-size: 19px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .home-buttons {
+        gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding: 11px 16px;
+        font-size: 13px;
+    }
+
+    .home-image {
+        width: min(100%, 280px);
+        height: 340px;
+    }
+}

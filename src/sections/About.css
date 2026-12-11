@@ -1,0 +1,30 @@
+.about {
+    padding: 90px 8%;
+    background-color: #ffffff;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.section-label {
+    color: #b08b3c;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.about-content h2 {
+    color: #101b35;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about-content p:not(.section-label) {
+    color: #555b68;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
