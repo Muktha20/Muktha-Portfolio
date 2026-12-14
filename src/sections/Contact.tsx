@@ -5,29 +5,34 @@ function Contact() {
     return (
         <section id="contact" className="contact">
             <div className="contact-heading">
-                <p className="section-label">LET'S CONNECT</p>
-                <h2>Get In Touch</h2>
+                <p className="section-label">05 / GET IN TOUCH</p>
+                <h2>Let's Start a Conversation<span>.</span></h2>
                 <p>
-                    I am open to software development opportunities.
-                    Feel free to connect with me.
+                    Open to software development opportunities,
+                    collaborations, and meaningful conversations.
                 </p>
             </div>
 
             <div className="contact-content">
                 <div className="contact-info">
-                    <h3>Let's work together!</h3>
+                    <p className="contact-eyebrow">CONTACT DETAILS</p>
+                    <h3>I'd love to hear from you.</h3>
 
-                    <p>
-                        Have an opportunity or want to discuss a project?
-                        I'd be happy to hear from you.
+                    <p className="contact-description">
+                        Whether you have a job opportunity, a project idea,
+                        or simply want to connect, feel free to reach out.
                     </p>
 
                     <a
                         href="mailto:mukthamuktha662@gmail.com"
                         className="contact-link"
                     >
-                        <span>Email</span>
-                        mukthamuktha662@gmail.com
+                        <span className="contact-icon">✉</span>
+                        <span className="contact-link-text">
+                            <small>EMAIL</small>
+                            mukthamuktha662@gmail.com
+                        </span>
+                        <span className="contact-arrow">↗</span>
                     </a>
 
                     <a
@@ -36,8 +41,12 @@ function Contact() {
                         rel="noreferrer"
                         className="contact-link"
                     >
-                        <span>LinkedIn</span>
-                        Visit my LinkedIn profile
+                        <span className="contact-icon">in</span>
+                        <span className="contact-link-text">
+                            <small>LINKEDIN</small>
+                            Connect with me
+                        </span>
+                        <span className="contact-arrow">↗</span>
                     </a>
 
                     <a
@@ -46,25 +55,36 @@ function Contact() {
                         rel="noreferrer"
                         className="contact-link"
                     >
-                        <span>GitHub</span>
-                        Visit my GitHub profile
+                        <span className="contact-icon">⌘</span>
+                        <span className="contact-link-text">
+                            <small>GITHUB</small>
+                            Explore my projects
+                        </span>
+                        <span className="contact-arrow">↗</span>
                     </a>
                 </div>
 
                 <div className="contact-message">
-                    <h3>Looking for a Developer?</h3>
+                    <span className="contact-message-number">LET'S CONNECT</span>
 
-                    <p>
-                        I am excited to learn, contribute, and grow
-                        as a software developer.
-                    </p>
+                    <div>
+                        <h3>Have an opportunity in mind?</h3>
+                        <p>
+                            I'm ready to learn, contribute, and grow
+                            as a software developer. Let's connect.
+                        </p>
+                    </div>
 
                     <a
-                        href="mailto:mukthamuktha662@gmail.com"
+                        href="mailto:mukthamuktha662@gmail.com?subject=Software%20Development%20Opportunity"
                         className="contact-button"
                     >
-                        Send Me an Email
+                        Send Me an Email <span>↗</span>
                     </a>
+
+                    <span className="contact-decoration" aria-hidden="true">
+                        M.
+                    </span>
                 </div>
             </div>
         </section>
@@ -72,4 +92,3 @@ function Contact() {
 }
 
 export default Contact
-

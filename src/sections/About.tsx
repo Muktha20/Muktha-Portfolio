@@ -4,55 +4,70 @@ import './About.css'
 function About() {
     return (
         <section id="about" className="about">
-
             <div className="about-layout">
 
                 <div className="about-intro">
-                    <p className="section-label">GET TO KNOW ME</p>
+                    <p className="section-label">01 / ABOUT ME</p>
 
                     <h2>
-                        About <span>Me.</span>
+                        Computer Science
+                        <span> & Engineering</span>
+                        Graduate
                     </h2>
 
                     <p className="about-highlight">
-                        Building my foundation in software development
-                        through continuous learning and practical projects.
+                        Interested in Java Full Stack Development.
                     </p>
 
-                    <div className="about-tech">
-                        <span>Java</span>
-                        <span>SQL</span>
-                        <span>JavaScript</span>
-                        <span>Web Development</span>
+                    <div className="about-stats">
+                        <div className="stat-item">
+                            <span className="stat-number">8.9</span>
+                            <span className="stat-label">CGPA</span>
+                        </div>
+
+                        <div className="stat-divider" />
+
+                        <div className="stat-item">
+                            <span className="stat-number">BE</span>
+                            <span className="stat-label">DEGREE</span>
+                        </div>
                     </div>
+
+                    <p className="college-name">
+                        ACS COLLEGE OF ENGINEERING
+                    </p>
                 </div>
 
                 <div className="about-content">
+                    <h3>A little about me</h3>
 
                     <p>
-                        I am a Computer Science graduate with a strong
-                        interest in Java Full Stack Development and software
-                        engineering. I enjoy learning new technologies and
-                        building responsive, user-friendly web applications.
+                        I am a Computer Science and Engineering graduate
+                        interested in Java Full Stack Development.
                     </p>
 
                     <p>
-                        My technical skills include Java, SQL, HTML, CSS,
-                        JavaScript, and database concepts. I am also exploring
-                        modern frameworks and development tools to strengthen
-                        my software development skills.
+                        I have a foundation in Java, SQL, HTML, CSS and
+                        JavaScript. I enjoy understanding how applications
+                        work and improving my development skills through
+                        hands-on practice.
                     </p>
 
                     <p>
-                        I am looking forward to starting my career in software
-                        development, contributing to real-world projects, and
-                        continuously growing as a developer.
+                        I am currently exploring modern development tools
+                        and frameworks while working on personal projects.
                     </p>
 
+                    <div className="about-tech">
+                        <span>JAVA</span>
+                        <span>SQL</span>
+                        <span>JAVASCRIPT</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
                 </div>
 
             </div>
-
         </section>
     )
 }
