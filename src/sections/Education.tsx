@@ -32,37 +32,61 @@ const certifications = [
 function Education() {
     return (
         <section id="education" className="education">
+
             <div className="education-heading">
                 <p className="section-label">MY BACKGROUND</p>
                 <h2>Education & Certifications</h2>
+                <p>
+                    My academic journey and professional learning.
+                </p>
             </div>
 
             <div className="education-layout">
+
                 <div className="education-column">
                     <h3>Education</h3>
 
-                    {education.map((item) => (
-                        <div className="education-card" key={item.degree}>
-                            <span className="education-duration">
-                                {item.duration}
-                            </span>
-                            <h4>{item.degree}</h4>
-                            <p>{item.institution}</p>
-                            <strong>{item.result}</strong>
-                        </div>
-                    ))}
+                    <div className="education-timeline">
+                        {education.map((item) => (
+                            <article
+                                className="education-card"
+                                key={item.degree}
+                            >
+                                <span className="education-dot"></span>
+
+                                <span className="education-duration">
+                                    {item.duration}
+                                </span>
+
+                                <h4>{item.degree}</h4>
+
+                                <p>{item.institution}</p>
+
+                                <strong>{item.result}</strong>
+                            </article>
+                        ))}
+                    </div>
                 </div>
 
                 <div className="certification-column">
                     <h3>Certifications</h3>
 
-                    {certifications.map((certificate) => (
-                        <div className="certification-card" key={certificate}>
-                            <span className="certificate-icon">✦</span>
-                            <p>{certificate}</p>
-                        </div>
-                    ))}
+                    <div className="certification-list">
+                        {certifications.map((certificate, index) => (
+                            <article
+                                className="certification-card"
+                                key={certificate}
+                            >
+                                <span className="certificate-number">
+                                    0{index + 1}
+                                </span>
+
+                                <p>{certificate}</p>
+                            </article>
+                        ))}
+                    </div>
                 </div>
+
             </div>
         </section>
     )

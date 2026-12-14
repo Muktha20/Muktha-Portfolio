@@ -31,18 +31,28 @@ const projects = [
 function Projects() {
     return (
         <section id="projects" className="projects">
+
             <div className="projects-heading">
                 <p className="section-label">MY WORK</p>
                 <h2>Featured Projects</h2>
-                <p>Some projects and development work I have explored.</p>
+                <p>
+                    Exploring ideas and building practical solutions
+                    through technology.
+                </p>
             </div>
 
             <div className="projects-grid">
                 {projects.map((project) => (
                     <article className="project-card" key={project.number}>
-                        <span className="project-number">{project.number}</span>
 
-                        <p className="project-type">{project.type}</p>
+                        <div className="project-top">
+                            <span className="project-number">
+                                {project.number}
+                            </span>
+                            <span className="project-type">
+                                {project.type}
+                            </span>
+                        </div>
 
                         <h3>{project.title}</h3>
 
@@ -52,12 +62,16 @@ function Projects() {
 
                         <div className="project-technologies">
                             {project.technologies.map((technology) => (
-                                <span key={technology}>{technology}</span>
+                                <span key={technology}>
+                                    {technology}
+                                </span>
                             ))}
                         </div>
+
                     </article>
                 ))}
             </div>
+
         </section>
     )
 }

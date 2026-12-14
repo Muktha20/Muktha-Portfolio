@@ -1,29 +1,83 @@
+/* Global Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Smooth Scrolling */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
+/* Global Theme */
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #f1f5f9;
+  background: #0b1224;
+
+  --navy: #0b1224;
+  --navy-light: #101b35;
+  --navy-card: #14213d;
+  --blue: #4da3ff;
+  --gold: #d4af63;
+  --text-light: #f1f5f9;
+  --text-muted: #aab7cc;
+  --border: rgba(148, 163, 184, 0.18);
+}
+
+/* Body */
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f8f9fc;
-  color: #101b35;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--navy);
+  color: var(--text-light);
+  line-height: 1.6;
+  min-width: 320px;
 }
 
+/* React Root */
 #root {
   width: 100%;
   min-height: 100vh;
 }
 
+/* Common Section Spacing */
 section {
   padding: 80px 8%;
+}
+
+/* Common Headings */
+h1,
+h2,
+h3 {
+  line-height: 1.2;
 }
 
 h1 {
   font-size: 42px;
   margin-bottom: 20px;
+}
+
+/* Selection Colour */
+::selection {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+/* Responsive Global Spacing */
+@media (max-width: 768px) {
+  section {
+    padding: 65px 6%;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 50px 5%;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
 }

@@ -1,3 +1,4 @@
+/* Home Section */
 .home {
     min-height: 85vh;
     display: flex;
@@ -5,62 +6,92 @@
     justify-content: space-between;
     padding: 70px 8%;
     gap: 40px;
+    background: linear-gradient(135deg, #0b1224, #142746, #101b35);
 }
 
+/* Home Content */
 .home-content {
     max-width: 600px;
 }
 
+.home-content>p:first-child {
+    color: #4da3ff;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
 .home-content h1 {
     font-size: 55px;
-    color: #101b35;
+    color: #ffffff;
     margin: 15px 0;
 }
 
 .home-content h2 {
     font-size: 26px;
-    color: #b08b3c;
+    color: #d4af63;
     margin-bottom: 20px;
 }
 
 .home-content p {
     font-size: 17px;
     line-height: 1.8;
+    color: #c3cede;
 }
 
+/* Buttons */
 .home-buttons {
     display: flex;
     gap: 15px;
     margin-top: 30px;
+    flex-wrap: wrap;
 }
 
 .btn-primary,
 .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 13px 25px;
-    border-radius: 6px;
+    border-radius: 8px;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
+/* Primary Button */
 .btn-primary {
-    background-color: #101b35;
-    color: white;
-}
-
-.btn-secondary {
-    border: 2px solid #101b35;
+    background: #d4af63;
     color: #101b35;
+    border: 2px solid #d4af63;
 }
 
-.btn-primary:hover {
-    background-color: #b08b3c;
+/* Secondary Buttons */
+.btn-secondary {
+    background: rgba(77, 163, 255, 0.08);
+    border: 2px solid #4da3ff;
+    color: #ffffff;
 }
 
+/* Consistent Hover Effect */
+.btn-primary:hover,
 .btn-secondary:hover {
-    background-color: #101b35;
-    color: white;
+    background: #ffffff;
+    color: #101b35;
+    border-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(77, 163, 255, 0.2);
 }
 
+/* Keyboard Focus */
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+    outline: 3px solid #4da3ff;
+    outline-offset: 4px;
+}
+
+/* Profile Image */
 .home-image {
     width: 350px;
     height: 420px;
@@ -68,7 +99,7 @@
     border: 5px solid #d4af63;
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 12px 30px rgba(16, 27, 53, 0.15);
+    box-shadow: 0 12px 35px rgba(77, 163, 255, 0.18);
 }
 
 .home-image img {
@@ -79,7 +110,7 @@
     display: block;
 }
 
-/* Tablet screens */
+/* Tablet Screens */
 @media (max-width: 850px) {
     .home {
         flex-direction: column;
@@ -118,7 +149,7 @@
     }
 }
 
-/* Mobile screens */
+/* Mobile Screens */
 @media (max-width: 480px) {
     .home {
         padding: 45px 5%;

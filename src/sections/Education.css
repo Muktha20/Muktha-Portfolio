@@ -1,89 +1,186 @@
+/* Education Section */
 .education {
-    padding: 90px 8%;
-    background-color: #f8f9fc;
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #f4f6fa, #e9eef6);
 }
 
+/* Section Heading */
 .education-heading {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 60px;
+}
+
+.education .section-label {
+    color: #b08b3c;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 14px;
 }
 
 .education-heading h2 {
     color: #101b35;
-    font-size: 38px;
+    font-size: 40px;
+    margin-bottom: 15px;
 }
 
+.education-heading>p:last-child {
+    color: #626d7f;
+    font-size: 16px;
+}
+
+/* Main Layout */
 .education-layout {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr;
-    gap: 35px;
-    max-width: 1100px;
+    gap: 45px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
+/* Column Headings */
 .education-column h3,
 .certification-column h3 {
     color: #101b35;
     font-size: 23px;
-    margin-bottom: 22px;
+    margin-bottom: 28px;
 }
 
-.education-card,
-.certification-card {
-    background-color: #ffffff;
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid #e5e7eb;
-    margin-bottom: 18px;
-    box-shadow: 0 5px 15px rgba(16, 27, 53, 0.05);
+/* Education Timeline */
+.education-timeline {
+    position: relative;
+    padding-left: 28px;
 }
 
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 10px;
+    bottom: 30px;
+    width: 2px;
+    background: linear-gradient(#d4af63, #4da3ff);
+}
+
+.education-card {
+    position: relative;
+    background: #ffffff;
+    padding: 27px;
+    border: 1px solid #e5e9f0;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 7px 22px rgba(16, 27, 53, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-card:hover,
+.certification-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 30px rgba(16, 27, 53, 0.11);
+}
+
+/* Timeline Dots */
+.education-dot {
+    position: absolute;
+    left: -34px;
+    top: 32px;
+    width: 13px;
+    height: 13px;
+    background: #d4af63;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #d4af63;
+}
+
+/* Education Details */
 .education-duration {
-    color: #b08b3c;
-    font-size: 14px;
-    font-weight: bold;
+    display: inline-block;
+    color: #a17b32;
+    background: #f8f1e3;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
 }
 
 .education-card h4 {
     color: #101b35;
     font-size: 18px;
-    margin: 12px 0 8px;
+    line-height: 1.5;
+    margin: 15px 0 8px;
 }
 
 .education-card p {
-    color: #626978;
+    color: #626d7f;
+    font-size: 15px;
     margin-bottom: 12px;
 }
 
 .education-card strong {
-    color: #b08b3c;
+    color: #a17b32;
     font-size: 14px;
+}
+
+/* Certification Cards */
+.certification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
 }
 
 .certification-card {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 18px;
+    background: #ffffff;
+    padding: 23px;
+    border: 1px solid #e5e9f0;
+    border-left: 4px solid #d4af63;
+    border-radius: 10px;
+    box-shadow: 0 7px 22px rgba(16, 27, 53, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.certificate-icon {
+.certificate-number {
     color: #b08b3c;
-    font-size: 23px;
+    font-size: 19px;
+    font-weight: 800;
 }
 
 .certification-card p {
-    color: #101b35;
+    color: #17233f;
     font-size: 15px;
     font-weight: 600;
     line-height: 1.6;
 }
 
-@media (max-width: 750px) {
+/* Tablet */
+@media (max-width: 850px) {
     .education-layout {
         grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .education {
+        padding: 60px 5%;
     }
 
     .education-heading h2 {
         font-size: 30px;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+
+    .education-card h4 {
+        font-size: 16px;
+    }
+
+    .certification-card {
+        padding: 18px;
     }
 }

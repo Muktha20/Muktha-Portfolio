@@ -1,55 +1,114 @@
 .footer {
-    background-color: #101b35;
+    position: relative;
+    background: linear-gradient(135deg, #0b1224, #101b35, #172b4d);
     color: #ffffff;
-    padding: 55px 8% 20px;
+    padding: 65px 8% 22px;
     text-align: center;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, #d4af63, #4da3ff);
+    border-radius: 5px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 .footer-content h2 {
     color: #d4af63;
-    font-size: 28px;
+    font-size: 30px;
     margin-bottom: 12px;
+    letter-spacing: 0.5px;
 }
 
 .footer-content>p {
-    color: #d6d9e1;
+    color: #c3cede;
     font-size: 15px;
-    margin-bottom: 28px;
-    line-height: 1.7;
+    margin-bottom: 30px;
+    line-height: 1.8;
 }
 
 .footer-links,
 .footer-socials {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 25px;
-    margin-bottom: 25px;
+    gap: 28px;
+    margin-bottom: 27px;
 }
 
 .footer a {
-    color: #ffffff;
+    color: #e2e8f0;
     text-decoration: none;
     font-size: 14px;
-    transition: color 0.3s ease;
+    transition: color 0.3s ease, transform 0.3s ease;
 }
 
 .footer a:hover {
     color: #d4af63;
+    transform: translateY(-2px);
+}
+
+.footer-socials {
+    gap: 15px;
+    margin-bottom: 35px;
 }
 
 .footer-socials a {
     color: #d4af63;
-    font-weight: bold;
+    font-weight: 600;
+    padding: 9px 20px;
+    border: 1px solid rgba(212, 175, 99, 0.4);
+    border-radius: 25px;
+}
+
+.footer-socials a:hover {
+    background: #d4af63;
+    color: #101b35;
+    border-color: #d4af63;
+}
+
+.footer a:focus-visible {
+    outline: 2px solid #4da3ff;
+    outline-offset: 4px;
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    padding-top: 20px;
-    margin-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 22px;
+    margin-top: 20px;
 }
 
 .footer-bottom p {
-    color: #c5c9d3;
+    color: #aab7cc;
     font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 55px 5% 20px;
+    }
+
+    .footer-content h2 {
+        font-size: 26px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+
+    .footer-socials {
+        gap: 12px;
+    }
 }

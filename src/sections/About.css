@@ -1,30 +1,156 @@
+/* About Section */
 .about {
-    padding: 90px 8%;
-    background-color: #ffffff;
+    padding: 100px 8%;
+    background:
+        radial-gradient(circle at 8% 15%,
+            rgba(212, 175, 99, 0.13),
+            transparent 30%),
+        radial-gradient(circle at 95% 85%,
+            rgba(77, 163, 255, 0.08),
+            transparent 28%),
+        linear-gradient(135deg, #f4f6fa, #e9eef6);
 }
 
-.about-content {
-    max-width: 850px;
+/* Two Column Layout */
+.about-layout {
+    max-width: 1250px;
     margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 65px;
 }
 
-.section-label {
+/* Left Introduction */
+.about-intro {
+    padding: 25px 0;
+}
+
+.about .section-label {
     color: #b08b3c;
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
 }
 
-.about-content h2 {
+.about-intro h2 {
     color: #101b35;
-    font-size: 38px;
+    font-size: clamp(42px, 5vw, 58px);
+    line-height: 1.15;
     margin-bottom: 25px;
 }
 
-.about-content p:not(.section-label) {
-    color: #555b68;
+.about-intro h2 span {
+    color: #b08b3c;
+}
+
+.about-highlight {
+    max-width: 390px;
+    color: #596579;
     font-size: 17px;
     line-height: 1.8;
-    margin-bottom: 18px;
+    border-left: 3px solid #d4af63;
+    padding-left: 18px;
+}
+
+/* Technology Highlights */
+.about-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.about-tech span {
+    padding: 9px 15px;
+    border: 1px solid rgba(16, 27, 53, 0.15);
+    border-radius: 30px;
+    color: #17233f;
+    background: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.about-tech span:hover {
+    background: #101b35;
+    color: #ffffff;
+    border-color: #101b35;
+    transform: translateY(-3px);
+}
+
+/* About Content Card */
+.about-content {
+    padding: 48px;
+    background: #ffffff;
+    border-top: 4px solid #d4af63;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(16, 27, 53, 0.09);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-content:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 45px rgba(16, 27, 53, 0.13);
+}
+
+/* Paragraphs */
+.about-content p {
+    color: #515d70;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-intro {
+        text-align: center;
+    }
+
+    .about-highlight {
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .about-tech {
+        justify-content: center;
+    }
+
+    .about-content {
+        padding: 38px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .about {
+        padding: 60px 5%;
+    }
+
+    .about-intro h2 {
+        font-size: 38px;
+    }
+
+    .about-highlight {
+        font-size: 15px;
+    }
+
+    .about-content {
+        padding: 26px 22px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
 }
